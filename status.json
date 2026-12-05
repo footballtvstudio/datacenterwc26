@@ -68,6 +68,35 @@
       }
     },
     "world.football.cup": {
+      "ads_list": ["am"],
+      "am_ba": "ca-app-pub-1971827615469922/7523393022",
+      "am_in": "ca-app-pub-1971827615469922/4178295950",
+      "am_na": "ca-app-pub-1971827615469922/6421315917",
+      "app_id": "ca-app-pub-1971827615469922~6298116271",
+
+      "interval": 50000,
+      "is_id": "",
+      "get_channel_via_link": true,
+      
+      "stats_url123": "data/wc26/st",
+      "fi_url11": "data/wc26/fi",
+      "sta_url11": "data/wc26/sta",
+
+      "live_display_duration": 120,
+
+      "status":2,
+      "version_code":16,
+      "update_info":{
+        "update_title":"A new version is available",
+        "button_name":"Update app",
+        "des":"Watch World Cup 2026 Live Streaming online free on TV. Latest update for the standing, Lineups, Squad and much more from the world of football.",
+        "package":"world.football.cup",
+        "update_button":"Update now",
+        "icon":"https://raw.githubusercontent.com/footballtvstudio/datacenterwc26/master/app/icon.png",
+        "app_name":"World Cup 2026 Live Streaming"
+      }
+    },
+    "world.football.cup.bk": {
       "ads_list": ["am", "is"],
       "am_ba": "ca-app-pub-1971827615469922/7523393022",
       "am_in": "ca-app-pub-1971827615469922/4178295950",
